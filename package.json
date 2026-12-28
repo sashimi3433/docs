@@ -19,7 +19,7 @@
     "http-server": "^0.12.3"
   },
   "overrides": {
-    "node-forge": "^1.4.3",
+    "node-forge": "^1.5.0",
     "serialize-javascript": "^7.1.4",
     "decode-uri-component": "0.5.1",
     "websocket-driver@0": "0.8.3",
